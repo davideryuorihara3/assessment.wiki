@@ -27,4 +27,4 @@ Chrome でしか動作しません。
 
 [ニコニコ動画](http://www.nicovideo.jp)
 
-![](https://cdn.fccc.info/fZ4V/soroban/75b1c9b7b5cc63908713b148581a2713/soroban-guide-92/abed2b11-private.png?Expires=1470137010&Key-Pair-Id=APKAIXOVMBEKCVHZBGWQ&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4uZmNjYy5pbmZvLyovc29yb2Jhbi8qL3Nvcm9iYW4tZ3VpZGUtOTIvKi4qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNDcwMTM3MDEwfX19XX0_&Signature=SZ9wZUrtTBAPqITGUThrNFBH5SjPxJrLIBrOXFSllHlL46Tho1YAltWbz-IIsbIctLWdN65h0iEwtSbm5nNGiIXWYU74rASvn5d-Wup0rFQvgyC8a3E66rLTAYqOTtLNYsp-9qR2jppBygjJ-FT26lHO6FhmsTID26hRPGLLHTT59cbx0vr5u8qPl2dCOh1p0d1IdpVBO9wZcdSlv-QbFKCNk5B1eStpUWDOXdZt4-VNf7ijJoB25pwHmTzAg5dETa68psGVfPP85R4C7hO0%7E9%7E9mj-fC-wXLqFFgvTGl8In7m9VCz5v-XKMpljquHFXb3RccrlNEwGcazh7WwNE3g__)
+![](1http://uni.res.nimg.jp/img/system/user_work/2016/07/28/20160728131157_0561c.jpg)
