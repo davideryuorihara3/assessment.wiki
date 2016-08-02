@@ -31,6 +31,18 @@ Chrome でしか動作しません。
 |リンゴ|飛行機|
 |バナナ|車|
 
+<table>
+<tr>
+<th>果物</th><th>乗り物</th>
+</tr>
+<tr>
+<td>りんご</td><td>ひこうき</td>
+</tr>
+<tr>
+<td>りんご</td><td>ひこうき</td>
+</tr>
+</table>
+
 
 [ニコニコ動画](http://www.nicovideo.jp)
 
